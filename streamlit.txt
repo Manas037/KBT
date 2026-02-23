@@ -1,0 +1,27 @@
+Streamlit is a web based python framework
+
+instead of using html css we can directly create the dashboards chatbots forms tables etc
+
+what are the components which we use in Streamlit??
+
+Text Compo..
+
+title()
+header()
+subheader()
+write()
+
+Media Compo..
+image()
+video()
+
+layout compo..
+sidebar()
+columns()
+tabs()
+
+Input Compo
+text_input()
+number_input()
+selectbox()
+slider()
